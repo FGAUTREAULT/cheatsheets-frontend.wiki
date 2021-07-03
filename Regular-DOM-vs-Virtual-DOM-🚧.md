@@ -1,0 +1,1 @@
+Article coming to explain DOM and the difference with using Virtual DOM.
